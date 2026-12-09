@@ -284,11 +284,11 @@ For configuration and module details, see [`docs/overview.md`](docs/overview.md)
 
 ## Citation
 
-Citation metadata for the software are maintained in [`CITATION.cff`](CITATION.cff). A software/resource preprint is in preparation; its formal citation will be added here when publicly posted.
+Please cite the [bioRxiv preprint](https://www.biorxiv.org/content/10.64898/2026.10.27.762311) when using MitoOverview:
 
-```text
-Lopes E, Gai X. MitoOverview: a mode-gated mitochondrial DNA reporting workflow. Version 0.3.1. Medical College of Wisconsin.
-```
+> Gai X, Ahuja K, Lopes EN. **mito-overview: a mitochondrial report software**. bioRxiv [Preprint]. 2026. [doi:10.64898/2026.10.27.762311](https://doi.org/10.64898/2026.10.27.762311).
+
+The paper is the preferred citation in [`CITATION.cff`](CITATION.cff), which also retains the software metadata. Include the software version or exact commit used in your methods for reproducibility.
 
 ## Contributing and license
 

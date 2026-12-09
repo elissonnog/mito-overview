@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: mito-overview
-message: Please cite mito-overview version 0.3.1 using the metadata below.
+message: Please cite the bioRxiv preprint in preferred-citation and report the software version used.
 abstract: Mode-gated mitochondrial DNA evidence reporting workflow for aligned sequencing data.
 authors:
   - family-names: Lopes
@@ -20,3 +20,19 @@ keywords:
   - heteroplasmy
   - bioinformatics workflow
   - report generation
+preferred-citation:
+  type: "article"
+  title: "mito-overview: a mitochondrial report software"
+  authors:
+    - family-names: "Gai"
+      given-names: "X."
+    - family-names: "Ahuja"
+      given-names: "K."
+    - family-names: "Lopes"
+      given-names: "E. N."
+  journal: "bioRxiv"
+  year: 2026
+  date-published: "2026-10-29"
+  status: "preprint"
+  doi: "10.64898/2026.10.27.762311"
+  url: "https://www.biorxiv.org/content/10.64898/2026.10.27.762311"
